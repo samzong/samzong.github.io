@@ -54,6 +54,37 @@ code, pre {
   color: var(--vp-c-brand-1);
 }
 
+.tool-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.tool-cards a {
+  flex: 1 1 8.5rem;
+  padding: 8px 12px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg);
+}
+
+.tool-cards a:hover,
+.tool-cards a:focus-visible {
+  border-color: var(--vp-c-brand-1);
+}
+
+.tool-cards span {
+  float: right;
+  color: var(--vp-c-brand-1);
+}
+
+.tool-cards small {
+  display: block;
+  color: var(--vp-c-text-2);
+  font-size: 12px;
+}
+
 .note-list {
   display: flex;
   flex-direction: column;
