@@ -14,6 +14,30 @@ hero:
     - theme: alt
       text: About
       link: /about
+
+tools:
+  - name: recall
+    repo: samzong/Recall
+  - name: gmc
+    repo: samzong/gmc
+  - name: combe
+    repo: samzong/combe
+  - name: confer
+    repo: samzong/confer
+  - name: lathe
+    repo: lathe-cli/lathe
 ---
 
-<div class="now"><span class="cmd">$ whoami</span><br>samzong · Los Angeles<br><br><span class="cmd">$ now</span><br>building <a href="https://github.com/langgenius/dify">dify</a> @ langgenius<br>ex daocloud<br><br><span class="cmd">$ tools</span><br><a href="https://github.com/samzong/Recall">recall</a>  <a href="https://github.com/samzong/gmc">gmc</a>  <a href="https://github.com/samzong/combe">combe</a>  <a href="https://github.com/samzong/confer">confer</a>  <a href="https://github.com/lathe-cli/lathe">lathe</a></div>
+<div class="now">
+  <span class="cmd">$ whoami</span><br>samzong · Los Angeles<br><br>
+  <span class="cmd">$ now</span><br>building <a href="https://github.com/langgenius/dify">dify</a> @ langgenius<br>ex daocloud<br><br>
+  <span class="cmd">$ tools</span>
+  <div class="tool-cards">
+    <template v-for="tool in $frontmatter.tools" :key="tool.name">
+      <a v-if="tool.repo" :href="'https://github.com/' + tool.repo">
+        {{ tool.name }} <span aria-hidden="true">↗</span>
+        <small>{{ tool.repo }}</small>
+      </a>
+    </template>
+  </div>
+</div>
