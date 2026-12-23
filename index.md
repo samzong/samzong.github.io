@@ -17,7 +17,7 @@ hero:
 
 tools:
   - name: recall
-    repo: samzong/Recall
+    repo: recall-org/Recall
   - name: gmc
     repo: samzong/gmc
   - name: combe
